@@ -1,0 +1,10 @@
+{
+	"id": "mobile-toolbar-sync",
+	"name": "Mobile Toolbar Sync",
+	"version": "0.1.0",
+	"minAppVersion": "1.5.7",
+	"description": "Keeps the mobile toolbar configuration the same across all your vaults and devices.",
+	"author": "soulshined",
+	"authorUrl": "https://github.com/soulshined",
+	"isDesktopOnly": false
+}
